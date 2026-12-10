@@ -3290,20 +3290,6 @@ button:focus-visible {
   border-radius: 6px;
 }
 
-/* Download CV button (hero tertiary CTA) */
-.btn-cv {
-  background: transparent;
-  color: var(--text-primary);
-  border: 1.5px solid var(--border-glass-hover);
-  backdrop-filter: blur(10px);
-}
-.btn-cv:hover {
-  background: var(--accent-soft);
-  border-color: var(--accent-primary);
-  color: var(--accent-primary);
-  transform: translateY(-2px);
-}
-
 /* Hero highlight stats */
 .hero-stats {
   display: flex;
@@ -3456,8 +3442,7 @@ button:focus-visible {
     animation: none;
   }
   .project-card:hover,
-  .filter-btn:hover,
-  .btn-cv:hover {
+  .filter-btn:hover {
     transform: none;
   }
 }

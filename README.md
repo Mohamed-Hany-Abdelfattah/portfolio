@@ -19,7 +19,6 @@ A modern, fully responsive personal portfolio for **Mohamed Hany** — Data Anal
 - **Scroll reveal animations** via `IntersectionObserver`
 - **WhatsApp-powered contact form** — submissions open a pre-filled chat
 - **Project technology filters** — Power BI / Excel / SQL / Cloud filtering with live counts
-- **Downloadable CV** — `Mohamed-Hany-CV.pdf` button in the hero and footer
 - **Animated counters & tools marquee** — scroll-triggered, reduced-motion aware
 - **SEO & social-ready** — Open Graph, Twitter Card, canonical URL, custom favicon, and `Person` structured data (JSON-LD)
 - **Accessible** — semantic landmarks, ARIA labels, keyboard-friendly controls
@@ -30,7 +29,6 @@ A modern, fully responsive personal portfolio for **Mohamed Hany** — Data Anal
 portfolio/
 ├── index.html          # Main portfolio page
 ├── 404.html            # Custom not-found page
-├── Mohamed-Hany-CV.pdf # Printable résumé, linked from hero & footer
 ├── css/
 │   └── style.css       # Full stylesheet (theming + responsiveness)
 ├── js/
