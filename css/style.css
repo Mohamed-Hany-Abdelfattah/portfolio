@@ -1508,7 +1508,6 @@ ul {
   transform: translateY(-1px);
 }
 
-/* Proficiency Metrics: Counters & Animated Skill Bars */
 /* --------------------------------------------------------------------------
    9. CERTIFICATIONS & TRAINING SECTION
    -------------------------------------------------------------------------- */
@@ -3258,4 +3257,207 @@ ul {
   top: 1rem;
   outline: 2px solid var(--accent-secondary);
   outline-offset: 2px;
+}
+
+
+/* --------------------------------------------------------------------------
+   16. PROFESSIONAL UPGRADES (v6): CV BUTTON, HERO STATS, TOOLS MARQUEE,
+       PROJECT FILTERS, SECTION TITLE RULE
+   -------------------------------------------------------------------------- */
+
+/* Gradient rule under centered section titles */
+.section-title {
+  position: relative;
+  padding-bottom: 1.15rem;
+}
+.section-title::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 72px;
+  height: 4px;
+  border-radius: var(--radius-full);
+  background: var(--accent-gradient);
+}
+
+/* Global visible focus for interactive elements */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Download CV button (hero tertiary CTA) */
+.btn-cv {
+  background: transparent;
+  color: var(--text-primary);
+  border: 1.5px solid var(--border-glass-hover);
+  backdrop-filter: blur(10px);
+}
+.btn-cv:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+  transform: translateY(-2px);
+}
+
+/* Hero highlight stats */
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.75rem;
+  margin-top: 1.9rem;
+}
+.hero-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding-right: 1.75rem;
+  border-right: 1px solid var(--border-glass);
+}
+.hero-stat:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+.hero-stat-number {
+  font-family: var(--font-heading);
+  font-size: 1.7rem;
+  font-weight: 800;
+  line-height: 1.1;
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: var(--accent-primary);
+}
+.hero-stat-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* Tools marquee (decorative strip between hero and about) */
+.tools-marquee {
+  overflow: hidden;
+  border-top: 1px solid var(--border-glass);
+  border-bottom: 1px solid var(--border-glass);
+  padding: 1rem 0;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.tools-marquee-track {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+  width: max-content;
+  animation: tools-marquee-scroll 30s linear infinite;
+}
+.tools-marquee:hover .tools-marquee-track {
+  animation-play-state: paused;
+}
+.tools-marquee-item {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+.tools-marquee-sep {
+  font-size: 0.55rem;
+  color: var(--accent-primary);
+}
+@keyframes tools-marquee-scroll {
+  to { transform: translateX(-50%); }
+}
+
+
+/* Project technology filters */
+.projects-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-bottom: 0.85rem;
+}
+.filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 1.05rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-glass);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+.filter-btn:hover {
+  border-color: var(--border-glass-hover);
+  color: var(--accent-primary);
+  transform: translateY(-1px);
+}
+.filter-btn.active {
+  background: var(--accent-gradient);
+  border-color: transparent;
+  color: #ffffff;
+  box-shadow: var(--shadow-button);
+}
+.filter-count {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.08rem 0.45rem;
+  border-radius: var(--radius-full);
+  background: var(--tag-bg);
+  color: var(--tag-text);
+}
+.filter-btn.active .filter-count {
+  background: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+}
+.projects-filter-status {
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 1.75rem;
+}
+.project-card.is-hidden {
+  display: none;
+}
+.project-card {
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal), border-color var(--transition-normal);
+}
+.project-card:hover {
+  transform: translateY(-4px);
+}
+
+/* v6 responsive + reduced motion */
+@media (max-width: 768px) {
+  .hero-stats {
+    gap: 1.15rem;
+  }
+  .hero-stat {
+    padding-right: 1.15rem;
+  }
+  .hero-stat-number {
+    font-size: 1.4rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tools-marquee-track {
+    animation: none;
+  }
+  .project-card:hover,
+  .filter-btn:hover,
+  .btn-cv:hover {
+    transform: none;
+  }
 }

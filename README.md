@@ -18,6 +18,9 @@ A modern, fully responsive personal portfolio for **Mohamed Hany** — Data Anal
 - **Scroll-spy** active link highlighting in both desktop and mobile nav
 - **Scroll reveal animations** via `IntersectionObserver`
 - **WhatsApp-powered contact form** — submissions open a pre-filled chat
+- **Project technology filters** — Power BI / Excel / SQL / Cloud filtering with live counts
+- **Downloadable CV** — `Mohamed-Hany-CV.pdf` button in the hero and footer
+- **Animated counters & tools marquee** — scroll-triggered, reduced-motion aware
 - **SEO & social-ready** — Open Graph, Twitter Card, canonical URL, custom favicon, and `Person` structured data (JSON-LD)
 - **Accessible** — semantic landmarks, ARIA labels, keyboard-friendly controls
 
@@ -27,6 +30,7 @@ A modern, fully responsive personal portfolio for **Mohamed Hany** — Data Anal
 portfolio/
 ├── index.html          # Main portfolio page
 ├── 404.html            # Custom not-found page
+├── Mohamed-Hany-CV.pdf # Printable résumé, linked from hero & footer
 ├── css/
 │   └── style.css       # Full stylesheet (theming + responsiveness)
 ├── js/
@@ -40,13 +44,15 @@ portfolio/
 
 ## 📦 Featured Repositories
 
-The portfolio links to five real repositories, each in its own project card:
+The portfolio links to seven real repositories, each in its own project card:
 
 | Project | Repository | Stack |
 |---------|-----------|-------|
-| Interactive Excel Sales Dashboard | [Sales-Dashboard-Excel](https://github.com/Mohamed-Hany-Abdelfattah/Sales-Dashboard-Excel) | Excel, SUMPRODUCT, Live Filters, EGP/USD Conversion |
+| Superstore Power BI Dashboard | [Superstore-PowerBI-Dashboard](https://github.com/Mohamed-Hany-Abdelfattah/Superstore-PowerBI-Dashboard) | Power BI, DAX, Power Query, Star Schema, Row-Level Security |
+| Superstore Management Dashboard 2016-2019 | [Superstore-Management-Dashboard](https://github.com/Mohamed-Hany-Abdelfattah/Superstore-Management-Dashboard) | Excel, PivotTables, Slicers, KPI Dashboard |
+| Sales Analytics Dashboard 2022-2025 | [SALES-ANALYTICS-DASHBOARD](https://github.com/Mohamed-Hany-Abdelfattah/SALES-ANALYTICS-DASHBOARD) | Excel, Live Filters, SUMIFS/INDEX-MATCH, EGP/USD Toggle |
 | E-Commerce Sales Analytics | [E-Commerce-Sales-Analytics](https://github.com/Mohamed-Hany-Abdelfattah/E-Commerce-Sales-Analytics) | Excel, SUMIFS/COUNTIFS, INDEX/MATCH |
-| Retail Sales Performance Dashboard 2025 | [Retail-Sales-Performance-Dashboard](https://github.com/Mohamed-Hany-Abdelfattah/Retail-Sales-Performance-Dashboard) | Excel, SUMIF/SUMPRODUCT, KPI Dashboards |
+| Retail Sales Performance Dashboard 2025 | [Retail-Sales-Performance-Dashboard](https://github.com/Mohamed-Hany-Abdelfattah/Retail-Sales-Performance-Dashboard) | Excel, SUMIF/SUMPRODUCT, KPI Dashboard |
 | Online Competition & Voting Platform Database | [Competition-Voting-Platform-DB](https://github.com/Mohamed-Hany-Abdelfattah/Competition-Voting-Platform-DB) | SQL Server, T-SQL, ERD |
 | AWS Cloud Computing Project | [aws-cloud-computing-project](https://github.com/Mohamed-Hany-Abdelfattah/aws-cloud-computing-project) | AWS: IAM, VPC, EC2, S3, RDS, ALB, Auto Scaling |
 

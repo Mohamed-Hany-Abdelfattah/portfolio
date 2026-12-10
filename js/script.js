@@ -685,4 +685,76 @@ document.addEventListener('DOMContentLoaded', () => {
       stepLightbox(1);
     }
   });
+
+  // --------------------------------------------------------------------------
+  // 10. PROJECT TECHNOLOGY FILTERS
+  // --------------------------------------------------------------------------
+  const filterButtons = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card[data-category]');
+  const filterStatus = document.getElementById('projectsFilterStatus');
+
+  filterButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      filterButtons.forEach((b) => {
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
+
+      const filter = btn.getAttribute('data-filter');
+      let visibleCount = 0;
+      projectCards.forEach((card) => {
+        const show = filter === 'all' || card.getAttribute('data-category') === filter;
+        card.classList.toggle('is-hidden', !show);
+        if (show) {
+          visibleCount += 1;
+          card.classList.add('active'); // ensure reveal state if not yet scrolled into view
+        }
+      });
+
+      if (filterStatus) {
+        filterStatus.textContent = 'Showing ' + visibleCount + ' of ' + projectCards.length + ' projects';
+      }
+    });
+  });
+
+  // --------------------------------------------------------------------------
+  // 11. ANIMATED HERO COUNTERS
+  // --------------------------------------------------------------------------
+  const counters = document.querySelectorAll('[data-count]');
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function animateCounter(el) {
+    const target = parseInt(el.getAttribute('data-count'), 10);
+    if (Number.isNaN(target)) return;
+    if (prefersReducedMotion) {
+      el.textContent = target.toLocaleString('en-US');
+      return;
+    }
+    const duration = 1500;
+    const startTime = performance.now();
+    function tick(now) {
+      const progress = Math.min((now - startTime) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.round(target * eased).toLocaleString('en-US');
+      if (progress < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  if (counters.length && 'IntersectionObserver' in window && !prefersReducedMotion) {
+    const counterObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            animateCounter(entry.target);
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.4 }
+    );
+    counters.forEach((el) => counterObserver.observe(el));
+  }
 });
