@@ -209,7 +209,7 @@
           </div>
 
           <div class="hero-stats" aria-label="Portfolio highlights">
-            <div class="hero-stat"><span class="hero-stat-number" data-count="7">7</span><span class="hero-stat-label">Projects Built</span></div>
+            <div class="hero-stat"><span class="hero-stat-number" data-count="8">8</span><span class="hero-stat-label">Projects Built</span></div>
             <div class="hero-stat"><span class="hero-stat-number" data-count="5">5</span><span class="hero-stat-label">Certifications Earned</span></div>
             <div class="hero-stat"><span class="hero-stat-number" data-count="9994">9,994</span><span class="hero-stat-label">Records Analyzed</span></div>
           </div>
@@ -729,19 +729,74 @@
         <div class="section-header reveal">
           <span class="section-badge">Selected Work</span>
           <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
-          <p class="section-subtitle">Seven real repositories spanning Power BI and Excel analytics, SQL Server database engineering, and AWS cloud architecture.</p>
+          <p class="section-subtitle">Eight real repositories spanning Power BI and Excel analytics, SQL Server database engineering, and AWS cloud architecture.</p>
         </div>
 
         <div class="projects-filters reveal" role="group" aria-label="Filter projects by technology">
-          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects <span class="filter-count">7</span></button>
-          <button type="button" class="filter-btn" data-filter="powerbi" aria-pressed="false">Power BI <span class="filter-count">1</span></button>
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects <span class="filter-count">8</span></button>
+          <button type="button" class="filter-btn" data-filter="powerbi" aria-pressed="false">Power BI <span class="filter-count">2</span></button>
           <button type="button" class="filter-btn" data-filter="excel" aria-pressed="false">Excel <span class="filter-count">4</span></button>
           <button type="button" class="filter-btn" data-filter="sql" aria-pressed="false">SQL &amp; Databases <span class="filter-count">1</span></button>
           <button type="button" class="filter-btn" data-filter="cloud" aria-pressed="false">Cloud <span class="filter-count">1</span></button>
         </div>
-        <p class="projects-filter-status" id="projectsFilterStatus" aria-live="polite">Showing all 7 projects</p>
+        <p class="projects-filter-status" id="projectsFilterStatus" aria-live="polite">Showing all 8 projects</p>
 
         <div class="projects-grid">
+          <!-- Featured project: DataVision — Bank Loan Analysis & Credit Risk Intelligence (DEPI graduation project) -->
+          <article class="glass-card project-card project-card--wide reveal" data-category="powerbi">
+            <div class="project-media">
+              <button class="project-media-btn" type="button"
+                      data-project-media='[{"src": "img/projects/datavision-home.png", "caption": "DataVision Home page — landing page with navigation to every analytical page and the data-quality line."}, {"src": "img/projects/datavision-overview.png", "caption": "DataVision Overview page — trend, geography, term and purpose, all driven by one metric switcher."}, {"src": "img/projects/datavision-risk.png", "caption": "DataVision Risk Insights page — default rate by grade, sub-grade and term, with a heatmap matrix."}]'
+                      data-project-title="DataVision — Bank Loan Analysis & Credit Risk Intelligence"
+                      aria-label="Open screenshot viewer for DataVision">
+                <picture>
+                  <source srcset="img/projects/datavision-home.webp" type="image/webp">
+                  <img class="project-media-img" src="img/projects/datavision-home.png" alt="DataVision Home dashboard — Power BI landing page for bank loan credit risk analysis" loading="lazy" decoding="async" width="1400" height="758">
+                </picture>
+                <span class="project-media-scrim" aria-hidden="true"></span>
+                <span class="project-media-cta" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg><span>View Screenshots</span></span>
+              </button>
+            </div>
+
+            <div class="project-body">
+              <div class="project-header">
+                <div class="project-type-badge">DEPI Graduation Project</div>
+                <div class="project-links">
+                  <a href="https://github.com/Mohamed-Hany-Abdelfattah/DataVision" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="View GitHub Repository" aria-label="GitHub Repository for DataVision">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <h3 class="project-title">DataVision — Bank Loan Analysis &amp; Credit Risk Intelligence</h3>
+              <p class="project-description">
+                End-to-end analytics pipeline over 38,576 US loans (2021) for a DEPI graduation project: Python cleaning and 15 engineered features, a SQL Server validation layer (7 checks, 5 views, 3 procedures), and a 6-page Power BI risk report with 79 DAX measures, 8 Row-Level Security roles, drill-through, drill-down and report-page tooltips. Funded $435.8M against $473.1M received, with a 13.82% default rate — $65.5M portfolio at risk and 43.1% loss given default; grade G defaults at 31.3% vs 5.7% for grade A. Every headline total is reproduced independently in Python, SQL Server and Power BI.
+              </p>
+
+              <div class="project-tech-stack">
+                <span class="tech-pill">Power BI</span>
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">SQL Server</span>
+                <span class="tech-pill">DAX</span>
+                <span class="tech-pill">Row-Level Security</span>
+                <span class="tech-pill">Drill-Through</span>
+              </div>
+
+              <div class="project-footer">
+                <a href="https://github.com/Mohamed-Hany-Abdelfattah/DataVision" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  <span>View on GitHub</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
           <!-- Project 0 (featured, full-width): Superstore Power BI Dashboard -->
           <article class="glass-card project-card project-card--wide reveal" data-category="powerbi">
             <div class="project-media">
